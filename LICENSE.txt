@@ -1,0 +1,37 @@
+openEDF™
+The open Enterprise Delivery Factory framework
+Originated by SprintBench™
+
+COPYRIGHT, LICENSE AND DISCLAIMER
+
+Copyright © 2026 SprintBench LLC - ALL RIGHTS RESERVED.
+
+The open Enterprise Delivery Factory framework (“openEDF™”) is the copyrighted intellectual property of SprintBench LLC (“SprintBench”). SprintBench encourages the wide distribution, discussion, and use of openEDF™ for education, research, evaluation, practical enterprise adoption, commercial and noncommercial implementation, adaptation, and community advancement.
+
+LICENSE AND ATTRIBUTION
+
+Accordingly, SprintBench hereby grants you a perpetual, worldwide, royalty-free, nonexclusive license to use, copy, publish, distribute, modify, and create derivative works of the openEDF™ framework, provided that all copies of openEDF™ and any derivative works contain a copy of this notice in full and display the attribution below. All rights not expressly granted are reserved.
+
+Attribution: “openEDF™, the open Enterprise Delivery Factory framework, originated by SprintBench™.”
+
+This license applies only to SprintBench’s rights in openEDF™ and its accompanying original reference materials. Third-party materials remain subject to their respective rights and license terms. No SprintBench account, fee, or membership is required to exercise the permissions granted here.
+
+TRADEMARKS
+
+openEDF™ and SprintBench™ are trademarks of SprintBench LLC. No right to use these trademarks or imply sponsorship, certification, or endorsement is granted, except to identify the source for attribution and to keep the names on complete, unmodified copies. Modified versions must use a different name, include the attribution stated above, and make clear that they have been modified. They may describe themselves as "based on openEDF™."
+
+WARRANTY AND SUITABILITY
+
+openEDF™ AND ITS REFERENCE MATERIALS ARE PROVIDED “AS IS”. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, SPRINTBENCH MAKES NO REPRESENTATIONS OR WARRANTIES, WHETHER EXPRESS, IMPLIED, OR STATUTORY, AND DISCLAIMS WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ACCURACY, COMPLETENESS, AND SUITABILITY FOR ANY PARTICULAR USE.
+
+Adopters are responsible for assessing the framework’s suitability for their circumstances, validating their implementations, and meeting their applicable legal, regulatory, security, and operational obligations. The synthetic examples illustrate concepts; they do not establish actual performance, control effectiveness, regulatory compliance, or a guaranteed business result.
+
+LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, neither SprintBench nor its contributors shall be liable for claims, losses, damages, costs, or expenses arising from the use of, reliance on, or inability to use openEDF™ or its reference materials. Nothing in this notice excludes or limits liability to the extent that applicable law prohibits such exclusion or limitation.
+
+THIRD-PARTY NOTICE
+
+openEDF™ refers to process elements of the APQC Process Classification Framework®.
+
+©2026 APQC. ALL RIGHTS RESERVED. This Process Classification Framework® (“PCF”) is the copyrighted intellectual property of APQC. APQC encourages the wide distribution, discussion, and use of the PCF for classifying and defining organizational processes. Accordingly, APQC hereby grants you a perpetual, worldwide, royalty-free license to use, copy, publish, modify, and create derivative works of the PCF, provided that all copies of the PCF and any derivative works contain a copy of this notice.
