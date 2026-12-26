@@ -1,0 +1,17 @@
+{
+  "Original IDs reconciled": 1313,
+  "Active IDs": 798,
+  "Retired/consolidated IDs": 515,
+  "SVGs validated": 80,
+  "draw.io XML documents validated": 16,
+  "Workflow placement / owning catalogue / linked evidence and AI IDs / canvas text bounds errors": 0,
+  "Control modes": {
+    "AI-assisted + verified rule / evidence check": 66,
+    "Automated rule / evidence check": 134,
+    "Independent automated/qualified verification": 43
+  },
+  "Delegated controls": 153,
+  "EA controls allocated to other functions": 17,
+  "Human decisions": 74,
+  "Human actions": 8
+}

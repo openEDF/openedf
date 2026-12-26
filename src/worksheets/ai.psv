@@ -1,0 +1,133 @@
+# ID without category|AI result (input citations, uncertainty and validation receipt required)
+EA-001|Extract capability candidates, overlap indicators and dependency links from demand and governed capability map; output a ranked trace with source references.
+EA-002|Derive candidate architecture fit criteria and evidence from applicable approved pattern text; map each to a DoD requirement and flag gaps.
+EA-003|Extract architecture novelty, dependency and boundary indicators from supplied scope/design; map to versioned triggers, mark unknowns.
+EA-005|Normalize proposed design into interface/dependency assertions and compare semantically to approved pattern requirements; output mismatches and source passages.
+EA-006|Extract actual interface and data-flow assertions from versioned models, documents, configurations or workflow artifacts; correlate independent test results and flag discrepancies.
+EA-007|Generate proposed inventory and ADR deltas from accepted version evidence; no direct write to authoritative baseline until validated.
+EA-009|Analyze supplied models or unstructured work products for hidden production dependencies; return candidate links for independent isolation testing.
+EA-010|Extract internal interface and data-use assertions and map them to approved integration pattern; identify unmatched requirements.
+EA-011|Summarize semantic compatibility of workflows/models and candidate schema/contract differences for independently executed tests.
+EA-012|Map transitive dependency, compatibility, transition and recovery obligations from design artifacts; output missing evidence and affected services.
+EA-013|Correlate actual-version test and recovery evidence to affected dependency and design requirements; identify unsupported equivalence assertions.
+EA-014|Generate critical failure-mode and fit-criterion candidates from approved architecture profile; trace each to source and flag uncovered dependency.
+EA-015|Cross-map material ADRs and design boundary assertions to architecture criteria and required concurrence; produce decision dossier with discrepancies.
+EA-016|Correlate independent as-built/failure/recovery evidence and identify contradictions or unsupported claims for critical reviewer.
+EA-017|Summarize unresolved systemic dependencies and architecture-debt trends from validated records for decision triage.
+BS-001|Extract measurable gap, proposed owner and duplicate capability/demand candidates from business case; attach source references.
+BS-002|Propose measurable outcome and benefit alternatives with baseline, target and measurement horizon derived from approved objective.
+BS-003|Extract customer/business impact and dependencies from approved scope and existing portfolio context; flag ambiguous assumptions.
+BS-006|Separate reported business benefit claims from independent DoD results; summarize conflicting or unsupported assertions.
+BS-007|Summarize measured value trends and bottleneck candidates using reconciled portfolio metrics; do not invent benefit values.
+BS-009|Compare contained proof findings to hypothesis; identify learning, limitations and unsupported production extrapolation.
+BS-010|Extract internal users and adoption criteria; propose limited success measures anchored to business objective.
+BS-011|Summarize verified internal adoption feedback and unintended workflow burden by criterion.
+BS-014|Construct critical customer/systemic impact scenarios from approved business case and identify unsupported thresholds.
+BS-015|Synthesize validated critical value/impact evidence, material adverse trends and accountable follow-up into sponsor decision brief.
+PO-001|Decompose demand into proposed artifact-neutral outcomes and dependencies; trace to approved business objective/APQC alignment.
+PO-002|Draft candidate observable criterion tests for code, data, documents, models, process and media; map evidence and exclusions to DoD.
+PO-006|Map verified actual-version evidence to each criterion, state omissions/conflicts and propose remediation questions.
+PO-007|Prepare source-linked acceptor dossier showing met/not-met/unresolved criteria, excluded scope and verified evidence; no acceptance decision.
+PO-009|Extract contained artifact evidence and scope limitations for independent test verification.
+PO-010|Draft interface, permitted internal-user and stakeholder validation criteria from limited outcome, flag missing coverage.
+PO-011|Map approved internal user feedback to criteria with disputed or unverified claims marked.
+PO-012|Reconcile applicable domain-supplied requirements and identify contradictory DoD/transition criteria.
+PO-013|Correlate defect/retest evidence by criterion and candidate version; distinguish readiness from acceptance.
+PO-014|Generate critical criterion-to-evidence coverage matrix from domain obligations and authorized acceptance thresholds.
+PO-015|Assemble critical acceptance dossier from verified mandatory evidence, domain dispositions and unresolved items; do not decide.
+PR-002|Extract pricing basis, delivery, remedy and acceptance assertions from scope; flag ambiguity against approved acquisition rules.
+PR-004|Draft proposed RFQ from approved clauses and authorized DoD with versioned source links; deterministic checks verify publication.
+PR-005|Normalize competing quote assertions, scope deviations and unstructured qualification documents to comparable fields; no signature authority.
+PR-010|Extract reference, coverage, subcontracting and data-protection assertions; map each to required evidence and mark unverified claims.
+PR-012|Correlate enhanced diligence documents with obligation checklist; identify contradictions or missing domain receipts.
+PR-014|Extract critical supplier due-diligence assertions from approved evidence; produce source-linked gaps/contradictions for designated signatory/domain authorities.
+LC-001|Extract potentially applicable rights, confidentiality and disclosure triggers from business scope and approved clauses; route uncertainty, no legal determination.
+LC-002|Compare proposed deliverable-rights and background-IP language to approved clause patterns; identify semantic differences.
+LC-003|Map verified jurisdiction/use/data facts to approved legal trigger catalogue; flag ambiguity for counsel without determining law.
+LC-004|Generate clause redline against approved language for verified version comparison; never authorize nonstandard terms.
+LC-006|Extract scope/rights differences from proposed amendments and executed terms; identify affected obligations for counsel.
+LC-010|Compare internal-data and third-party rights language against approved clause schedule and purpose; highlight deviations.
+LC-012|Trace production-related terms to applicable audit, liability, access, continuity and incident obligations; identify missing or ambiguous clauses.
+LC-014|Organize verified critical exposure facts and approved obligation references, identify unaddressed issues for legal authority; no legal conclusions.
+LC-015|Produce source-linked critical clause gap matrix and material deviations for designated counsel's actual determination.
+FN-002|Extract milestone and pricing assertions, map to contracted acceptance criteria and flag ambiguous payment basis.
+FN-007|Summarize anomalies from verified reconciliation and dispute facts for authorized Finance decision; amounts and payee validated deterministically.
+FN-014|Synthesize validated financial exposure, cost scenarios and critical supplier/resilience obligations for senior finance decision.
+GRC-001|Extract business exposure and portfolio dependency indicators from verified demand and governed risk catalogue; output unknowns.
+GRC-003|Normalize unstructured exposure declarations to typed facts with source evidence and uncertainty; deterministic engine evaluates hard triggers.
+GRC-007|Analyze authorized aggregate exposure and control-escape trends from verified records; identify emerging concentration or systemic anomalies.
+GRC-014|Extract critical data/service/privilege/systemic indicators into verified trigger checklist; no ability to override hard-trigger classification.
+GRC-015|Summarize verified critical domain dispositions, remaining exceptions and compensation into concise residual-risk decision dossier.
+GRC-017|Correlate validated critical relationship dependency signals and overdue remediation; flag material changes for risk owner.
+SEC-001|Identify potentially protected details in authorized demand context and propose minimal disclosure; mark uncertainty for verification.
+SEC-002|Draft artifact-specific threat/test criteria anchored to approved security requirement profile and permitted evidence.
+SEC-003|Extract permission, tool, data/secret and trust-boundary assertions from approved inputs; flag unusual paths for validation.
+SEC-004|Flag potentially sensitive content in authorized solicitation using semantic inspection, without exposing protected values to unauthorized model.
+SEC-006|Correlate verified security tool/test results, artifact content and version evidence; highlight suspicious findings and gaps for independent verification.
+SEC-009|Analyze approved contained artifact for suspicious content/link indicators; corroborate with appropriate independent format/security tests.
+SEC-011|Extract unusual internal dependencies/data references for independent boundary tests; never infer permissions or authorize access.
+SEC-012|Extract proposed threat/permission assumptions and enhanced supplier evidence; compare to security qualification profile.
+SEC-013|Correlate version-bound security scans or equivalent non-code evidence with criteria and verified remediation results.
+SEC-015|Synthesize critical cross-system threat, provenance and remediation evidence; flag contradictory/unproven assertions for independent security challenge.
+DP-001|Identify possible personal-data and excessive-use indicators from approved demand metadata; do not access unauthorized live records.
+DP-002|Draft purpose/minimization/deletion and handling criteria from approved data policy; trace to observable DoD evidence.
+DP-003|Extract data type, flow, purpose, location and party assertions from authorized map; flag unknowns for verification.
+DP-004|Flag potentially personal or disallowed data in authorized solicitation with minimized evidence; use approved data inspection tools.
+DP-006|Flag potential disallowed fields, purpose drift or unexpected data flow in approved artifact; corroborate independently.
+DP-009|Identify potential prohibited data indicators in approved contained artifact; tests independently establish data boundary.
+DP-011|Detect possible extra columns, references and purpose deviations in approved internal artifacts for independently verified data checks.
+DP-012|Map asserted production data flows to approved processing/safeguard requirements and applicable trigger references; identify evidence gaps.
+DP-013|Compare baseline and as-built data-flow representations; correlate independent access/minimization test evidence.
+DP-014|Assemble critical applicable impact/processing assessment evidence and missing attestations for designated privacy authority.
+DP-015|Correlate critical data lineage, handling evidence and independent tests; highlight contradictions without exposing sensitive raw data.
+QA-001|Propose observable verification strategies for supplied outcome type; flag assertions requiring discovery or expert assessment.
+QA-002|Generate candidate tests and coverage traces including negative cases for authorized DoD; criteria and test results independently verified.
+QA-005|Extract proposed verification methods, evidence and independence claims from quote and compare to approved DoD requirements.
+QA-006|Generate test candidates and correlate actual independent results/defect trace by criterion; flag ambiguous outcomes for qualified reviewer.
+QA-008|Draft contained negative test candidates and analyze actual independent evidence against observable criteria.
+QA-010|Generate limited approved internal scenario, interface/workflow/content test cases and coverage gaps.
+QA-011|Analyze version-bound test regressions and relevant recovery results; identify unsupported success claims.
+QA-012|Propose risk-based production regression, migration/recovery scenarios mapped to DoD and approved assurance profile.
+QA-013|Correlate independent enhanced test outcomes and remediation to exact candidate; flag coverage and lineage gaps.
+QA-014|Generate critical failure/negative test scenario candidates and coverage matrix for independent QA challenge.
+QA-015|Aggregate verified critical evidence per mandatory criterion; flag contradictions, independence gaps and unsupported conclusions.
+ENG-001|Map asserted artifact/process dependencies to authoritative inventory and propose bounded decomposition; flag unknown ownership.
+ENG-002|Draft artifact-appropriate reproducibility, portability, interface and handoff checklist from approved patterns.
+ENG-003|Extract tool/access/data/dependency boundary assertions and identify risk trigger candidates.
+ENG-006|Inspect authorized artifact structure, references and expected output semantics; correlate verified admission test results without admission authority.
+ENG-007|Prepare proposed handoff/repository/model/process delta against accepted version and approved continuity requirements.
+ENG-011|Analyze approved limited version/interface/dependency differences; identify compatibility and reversal cases for independent checks.
+ENG-012|Extract production integration, migration, observability and recovery obligations from proposed plan; identify missing criteria.
+ENG-013|Correlate verified lineage, dependency, integration and recovery evidence with exact production candidate.
+ENG-015|Synthesize critical provenance, migration/state-reconciliation and recovery evidence; flag inconsistencies for designated intake authority.
+CR-001|Extract affected environment, service dependency and possible change categories from demand; mark uncertain productive impact.
+CR-002|Derive candidate change/readiness/reversal evidence criteria from approved change pattern and scope.
+CR-003|Map proposed exposure and dependency changes to governed change risk triggers with sources for GRC validation.
+CR-006|Summarize verified readiness/gate signals, anomalies and recovery context for change coordination; deterministic gate engine enforces rules.
+CR-013|Analyze verified progression/health evidence for incident triage; cannot authorize expansion or waiver.
+CR-015|Correlate critical gate alerts and independent evidence for service decision dossier; only approved controller executes progression/recovery.
+OPS-001|Extract service gap, incident patterns and operational dependencies from authorized data; identify unknown support impact.
+OPS-002|Generate candidate service reliability, monitoring, handoff and recovery criteria from approved service profile.
+OPS-003|Map operational dependency and failure-mode assertions to approved risk triggers for verified classification.
+OPS-006|Summarize version-bound readiness and authorized telemetry anomalies for service authority; never authorize release.
+OPS-007|Synthesize verified service health, incident and handoff trends for operational corrective action.
+OPS-013|Summarize bounded production health changes and verified recovery evidence; no authority for progression decisions.
+OPS-015|Correlate critical health/incident and recovery evidence to approved gate thresholds for designated service owner; thresholds enforced deterministically.
+OPS-016|Identify anomalous patterns in verified post-release signals and unresolved follow-up evidence for service review.
+IA-002|Extract sampled DoD assertions and trace references; mark gaps for independent audit validation.
+IA-003|Identify candidate outlier lane/authority records in authorized audit sample; auditor determines findings.
+IA-004|Compare sampled RFQ/terms lineage and permission records; flag evidence gaps for independent review.
+IA-005|Extract sample Award/exception/early-work decision references and segregation anomalies for auditor evaluation.
+IA-006|Correlate sampled admission, assurance, release and acceptance records; surface conflicting assertions for independent audit.
+IA-007|Draft source-linked working-paper/follow-up summaries from validated samples; auditor determines finding closure.
+IA-008|Summarize sampled L1 containment/delegation receipt gaps for independent assessment.
+IA-009|Flag sampled limited-scope reassessment or delegation anomalies; auditor verifies.
+IA-010|Correlate sampled production version and decision receipts; identify missing independent evidence.
+IA-011|Summarize sample remediation evidence and unsupported management closure assertions for independent reviewer.
+IA-012|Identify candidate systemic patterns from approved critical sample; auditor independently validates.
+IA-013|Summarize verified critical findings and follow-up evidence for oversight reporting; no independent closure authority.
+HR-001|Extract capacity/supervision indicators from outcome brief and map to approved workforce trigger catalogue; do not infer employment status.
+HR-002|Identify potential prohibited supervision or staffing-alternative language for HR/LC review when unresolved.
+HR-003|Extract verified role/scope facts and match approved eligibility triggers; flag unknowns, no personal scoring.
+HR-004|Compare RFQ workforce language to approved scope-based requirements and privacy limits; flag prohibited or extraneous terms.
+RM-015|Correlate critical evidence source/version/decision records to identify candidate broken lineage; deterministic source/integrity validation remains required.

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use openEDF™ in published work, please cite it as below."
+title: "openEDF™: The open Enterprise Delivery Factory framework"
+type: software
+authors:
+  - family-names: King
+    given-names: Gregory B.
+    affiliation: SprintBench LLC
+version: "0.8"
+date-released: "2026-12-23"
+url: "https://sprintbench.com/openedf"
+repository-code: "https://github.com/openEDF/openedf"

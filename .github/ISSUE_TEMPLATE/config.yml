@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/openEDF/openedf/security/advisories/new
+    about: Please do not report security problems in a public issue.
+  - name: Download openEDF
+    url: https://github.com/openEDF/openedf/releases/latest
+    about: The latest release, with the walkthrough, dashboard and worksheets.

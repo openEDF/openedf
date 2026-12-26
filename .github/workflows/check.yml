@@ -1,0 +1,21 @@
+name: Check
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# No token permissions and no third-party actions are needed: the repository is public.
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the files
+        run: |
+          git init --quiet --object-format=sha256 .
+          git fetch --quiet --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_REF}"
+          git checkout --quiet FETCH_HEAD
+      - name: Check
+        run: python3 src/check.py

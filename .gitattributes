@@ -1,0 +1,8 @@
+# Keep every file byte for byte, so published hashes stay valid on every platform.
+* -text
+
+# Generated files: collapsed in pull request reviews.
+Dashboard/*.html linguist-generated
+Function_Views/SVG/** linguist-generated
+Function_Views/DrawIO/** linguist-generated
+Function_Views/Register/** linguist-generated

@@ -1,0 +1,41 @@
+﻿Evidence ID,Source function,Recipient action/decision ID,Recipient function,Relationship
+BS-E-001,Business Sponsor / Line of Business,PO-H-001,Requesting Owner / Product,Approved business gap and benefit rationale initiate outcome decomposition; sponsor authorizes demand separately.
+BS-E-002,Business Sponsor / Line of Business,FN-H-001,Finance / Accounts Payable,Budget delegate checks availability against benefit case and funded scope.
+PO-E-001,Requesting Owner / Product,EA-H-001,Enterprise Architecture,Business outcome brief and dependencies inform architectural gap/fit; no EA demand authorization.
+EA-E-002,Enterprise Architecture,PO-H-002,Requesting Owner / Product,Architecture fit constraints inform artifact-neutral DoD.
+QA-E-002,Quality Assurance / Test,PO-H-002,Requesting Owner / Product,Independent verification plan shapes measurable DoD; requesting owner remains accountable for scope.
+ENG-E-002,Engineering / Integration,PO-H-002,Requesting Owner / Product,Handoff and integration requirements become testable criteria where applicable.
+OPS-E-002,Operations / Site Reliability Engineering,PO-H-002,Requesting Owner / Product,Operational criteria apply where service effect is actually in scope.
+PO-E-003,Requesting Owner / Product,GRC-H-003,"Governance, Risk & Compliance / Third-Party Risk",Scope and exposure declaration supports risk classification.
+EA-E-003,Enterprise Architecture,GRC-H-003,"Governance, Risk & Compliance / Third-Party Risk","Design novelty, interfaces and dependency exposure inform GRC risk decision."
+SEC-E-003,Information Security,GRC-H-003,"Governance, Risk & Compliance / Third-Party Risk",Execution/access and trust boundary risks inform lane classification.
+DP-E-003,Privacy / Data Protection,GRC-H-003,"Governance, Risk & Compliance / Third-Party Risk",Data and privacy triggers inform risk classification.
+FN-E-003,Finance / Accounts Payable,GRC-H-003,"Governance, Risk & Compliance / Third-Party Risk",Financial exposure and authority limits inform lane classification.
+LC-E-003,Legal / Contracts,GRC-H-003,"Governance, Risk & Compliance / Third-Party Risk",Applicable legal triggers inform risk classification.
+CR-E-003,Change / Release Management,GRC-H-003,"Governance, Risk & Compliance / Third-Party Risk",Deployment/operational exposure informs profile; no implicit release.
+OPS-E-003,Operations / Site Reliability Engineering,GRC-H-003,"Governance, Risk & Compliance / Third-Party Risk","Service criticality, recovery constraints and blast radius inform profile."
+GRC-E-003,"Governance, Risk & Compliance / Third-Party Risk",PR-H-004,Procurement / Vendor Management,Approved lane determines qualification requirements before RFQ; unresolved unknown hold or authorized restricted discovery.
+PO-E-002,Requesting Owner / Product,PR-H-004,Procurement / Vendor Management,DoD baseline and testable scope inform RFQ posting.
+LC-E-004,Legal / Contracts,PR-H-004,Procurement / Vendor Management,Approved terms reference governs commercial formation.
+FN-E-004,Finance / Accounts Payable,PR-H-005,Procurement / Vendor Management,Budget reference enables commitment check; Finance retains authorization.
+PR-E-005,Procurement / Vendor Management,ENG-H-005,Engineering / Integration,Actual Award or separate explicit early-work authorization and scope guide protected execution; neither grants access.
+SEC-E-005,Information Security,ENG-H-005,Engineering / Integration,Scoped access decision informs coordination under permitted authority.
+GRC-E-005,"Governance, Risk & Compliance / Third-Party Risk",PR-D-005,Procurement / Vendor Management,Current lane and residual risk disposition informs authorized signatory; no automatic Award.
+ENG-E-006,Engineering / Integration,QA-H-006,Quality Assurance / Test,Actual version/intake and admission receipt support independent verification; no unsupported self-attestation.
+SEC-E-006,Information Security,ENG-D-006,Engineering / Integration,Security verification receipt informs admission when required; distinct decisions.
+EA-E-006,Enterprise Architecture,QA-H-006,Quality Assurance / Test,Fit evidence informs DoD verification where architectural criteria are in scope.
+DP-E-006,Privacy / Data Protection,QA-H-006,Quality Assurance / Test,Applicable data-handling verification informs assurance.
+QA-E-006,Quality Assurance / Test,OPS-H-006,Operations / Site Reliability Engineering,Independent verified readiness evidence informs separate service authorization when release applies.
+ENG-E-006,Engineering / Integration,CR-H-006,Change / Release Management,Version-bound admission evidence supports change coordination; no release permission.
+GRC-E-006,"Governance, Risk & Compliance / Third-Party Risk",OPS-D-006,Operations / Site Reliability Engineering,Current risk disposition informs applicable service release/expansion decision.
+CR-E-006,Change / Release Management,OPS-D-006,Operations / Site Reliability Engineering,Change readiness/gate evidence informs named operational authority; progression decision remains separate.
+QA-E-007,Quality Assurance / Test,PO-D-007,Requesting Owner / Product,Independent DoD verification supports human commercial accept/reject; no automatic acceptance.
+ENG-E-007,Engineering / Integration,PO-D-007,Requesting Owner / Product,Handoff evidence supports contracted criteria for continuity if applicable.
+PO-E-007,Requesting Owner / Product,FN-H-007,Finance / Accounts Payable,Human acceptance/rejection and actual terms provide settlement input; Finance reconciles and decides separately.
+FN-E-007,Finance / Accounts Payable,BS-H-007,Business Sponsor / Line of Business,Cost and settlement records support benefits/cost measurement.
+PO-E-007,Requesting Owner / Product,RM-H-007,Records Management,Authoritative acceptance/rejection decision linked in records custody.
+OPS-E-006,Operations / Site Reliability Engineering,RM-H-006,Records Management,Independent release/hold and runtime evidence linked separately from acceptance.
+PR-E-005,Procurement / Vendor Management,RM-H-005,Records Management,"Executed terms/Award or separate early-work record, signatures and actual timestamps retained."
+SEC-E-007,Information Security,GRC-H-007,"Governance, Risk & Compliance / Third-Party Risk",Outstanding issues/revocations inform residual-risk monitoring.
+GRC-E-007,"Governance, Risk & Compliance / Third-Party Risk",BS-H-007,Business Sponsor / Line of Business,Aggregate risk and follow-up inform portfolio evaluation.
+RM-E-007,Records Management,IA-H-007,Internal Audit,Authorized read-only evidence lineage supports independent audit sampling/follow-up; not a mandatory audit gate.

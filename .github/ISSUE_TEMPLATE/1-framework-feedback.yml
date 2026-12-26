@@ -1,0 +1,29 @@
+name: Framework feedback or proposal
+description: Something does not match how enterprises work, or could work better.
+title: "[Framework] "
+labels: ["framework"]
+body:
+  - type: textarea
+    id: gap
+    attributes:
+      label: What does not fit?
+      description: Describe the situation in general terms. Name the stage, function, control ID or risk lane if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would work better?
+      description: Optional. A clear problem is useful even without a solution.
+  - type: input
+    id: perspective
+    attributes:
+      label: Your perspective
+      description: Optional. For example, procurement, architecture, audit, delivery or supplier.
+  - type: checkboxes
+    id: confidential
+    attributes:
+      label: Confidentiality
+      options:
+        - label: This contains no confidential, employer or client information.
+          required: true
